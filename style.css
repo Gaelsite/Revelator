@@ -31,7 +31,7 @@ body{
     background-image:linear-gradient(to right,#b5e2dd7e, #426bf17e);
     border-radius: 14px;
     font-size:20px;
-    height:200px;
+    height:300px;
   }
   input{
     border:none;
@@ -59,7 +59,7 @@ body{
   }
   #vie{
     position:absolute;
-    top:940px;
+    top:1000px;
     left:8px;
   }
   @keyframes bouton{
