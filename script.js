@@ -1,4 +1,4 @@
-let x="Ton nom de famille est probablement DIALLO, prénom: Hawa et Jahyanna, Ta 13 ou 14ans,Tu passe en 4eme et ta des amis du nom Bintou, Alia,Gael et plus, tes quelqun de tres sympa malgré le fait que en toi tes souvent triste.";
+let x="Tu es sakamoto dev, un jeune plein de compétences ayant creer la société dev compagny qui regroupe tous les fan de tech et autre, tu as également appris a creer un bot.";
 function action() {
   let y=document.getElementById("vie");
 y.textContent=x;
